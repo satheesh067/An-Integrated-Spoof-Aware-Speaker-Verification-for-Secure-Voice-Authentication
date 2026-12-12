@@ -31,7 +31,7 @@ Modern generative AI (neural vocoders, diffusion audio synthesizers, and zero-sh
 ## 🏛️ System Architecture
 
 <p align="center">
-  <img src="assets/system-architecture.png" alt="VoiceGuard AI System Architecture" width="95%" />
+  <img src="assets/system-architecture.png" alt="VoiceGuard AI System Architecture" width="100%" />
 </p>
 
 ### End-to-End Operational Flow & Safeguard Gating
@@ -39,7 +39,7 @@ Modern generative AI (neural vocoders, diffusion audio synthesizers, and zero-sh
 Unconstrained linear fusion alone can allow high-similarity voice clones (`s_asv`) to overpower negative countermeasure scores (`s_cm`). To close this vulnerability, VoiceGuard AI enforces a **strict mandatory anti-spoof safeguard gate** (`require_cm_gate = True`) alongside learned score fusion:
 
 <p align="center">
-  <img src="assets/operational-flow.png" alt="Integrated SASV Operational Flow" width="95%" />
+  <img src="assets/operational-flow.png" alt="Integrated SASV Operational Flow" width="100%" />
 </p>
 
 <details>
